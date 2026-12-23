@@ -1,0 +1,841 @@
+date,vendor,ingredient,unit,pack_size,unit_price,qty_purchased
+2026-09-25,Midwest Harvest Foods,Chicken Breast,lb,40,117.35,6
+2026-09-25,Harborline Wholesale,Chicken Breast,lb,40,115.55,5
+2026-09-25,Midwest Harvest Foods,Chicken Thigh,lb,40,82.26,7
+2026-09-25,Harborline Wholesale,Chicken Thigh,lb,40,82.98,4
+2026-09-25,Midwest Harvest Foods,Turkey Breast,lb,20,88.04,12
+2026-09-25,Midwest Harvest Foods,Chickpeas,lb,25,26.74,4
+2026-09-25,Harborline Wholesale,Chickpeas,lb,25,27.13,7
+2026-09-25,Midwest Harvest Foods,Jasmine Rice,lb,50,34.52,5
+2026-09-25,Harborline Wholesale,Jasmine Rice,lb,50,34.72,4
+2026-09-25,Midwest Harvest Foods,Quinoa,lb,25,58.79,12
+2026-09-25,Harborline Wholesale,Brioche Bun,each,48,22.32,6
+2026-09-25,Midwest Harvest Foods,Brioche Bun,each,48,22.33,9
+2026-09-25,Harborline Wholesale,Flour Tortilla,each,120,25.56,14
+2026-09-25,Coastal Provisions Co.,Russet Potato,lb,50,22.67,5
+2026-09-25,Harborline Wholesale,Russet Potato,lb,50,21.38,5
+2026-09-25,Coastal Provisions Co.,Sweet Potato,lb,40,33.02,14
+2026-09-25,Coastal Provisions Co.,Romaine,lb,24,34.83,4
+2026-09-25,Harborline Wholesale,Romaine,lb,24,33.07,5
+2026-09-25,Coastal Provisions Co.,Kale,lb,12,24.38,12
+2026-09-25,Coastal Provisions Co.,Tomato,lb,25,38.09,4
+2026-09-25,Harborline Wholesale,Tomato,lb,25,36.15,4
+2026-09-25,Coastal Provisions Co.,Cucumber,lb,20,23.37,12
+2026-09-25,Coastal Provisions Co.,Red Onion,lb,25,18.86,8
+2026-09-25,Harborline Wholesale,Red Onion,lb,25,17.65,6
+2026-09-25,Coastal Provisions Co.,Avocado,each,48,53.24,5
+2026-09-25,Harborline Wholesale,Avocado,each,48,50.89,7
+2026-09-25,Coastal Provisions Co.,Cilantro,lb,6,26.36,8
+2026-09-25,Coastal Provisions Co.,Jalapeño,lb,10,17.34,13
+2026-09-25,Coastal Provisions Co.,Lemon,each,95,32.55,8
+2026-09-25,Harborline Wholesale,Lemon,each,95,30.71,7
+2026-09-25,Midwest Harvest Foods,Cheddar,lb,20,70.37,5
+2026-09-25,Harborline Wholesale,Cheddar,lb,20,71.43,7
+2026-09-25,Harborline Wholesale,Mayonnaise,gal,4,69.55,6
+2026-09-25,Midwest Harvest Foods,Mayonnaise,gal,4,71.17,6
+2026-09-25,Harborline Wholesale,Hot Sauce,gal,4,86.29,7
+2026-09-25,Harborline Wholesale,Teriyaki Sauce,gal,4,65.57,8
+2026-09-25,Harborline Wholesale,Ranch Dressing,gal,4,55.33,11
+2026-09-25,Harborline Wholesale,Hot Honey,gal,1,27.68,10
+2026-09-25,Harborline Wholesale,Olive Oil,gal,6,117.51,7
+2026-09-25,Midwest Harvest Foods,Olive Oil,gal,6,124.85,5
+2026-09-25,Harborline Wholesale,Fryer Oil,gal,35,553.74,7
+2026-09-25,Midwest Harvest Foods,Seasoning Blend,lb,10,61.65,12
+2026-09-25,Midwest Harvest Foods,Chicken Breading,lb,25,45.46,5
+2026-09-25,Harborline Wholesale,Chicken Breading,lb,25,45.21,7
+2026-09-25,Midwest Harvest Foods,Macaroni,lb,20,22.46,15
+2026-09-25,Harborline Wholesale,Cheese Sauce,gal,4,49.23,16
+2026-09-25,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.72,6
+2026-09-25,Harborline Wholesale,Coleslaw Mix,lb,20,24.68,8
+2026-09-25,Harborline Wholesale,Lemonade Concentrate,gal,4,70.59,13
+2026-09-25,Harborline Wholesale,Black Tea,lb,5,41.94,10
+2026-09-25,Harborline Wholesale,Sparkling Water,each,24,9.78,9
+2026-09-25,Harborline Wholesale,Coffee Beans,lb,5,61.48,6
+2026-09-25,Midwest Harvest Foods,Coffee Beans,lb,5,64.11,6
+2026-09-25,Harborline Wholesale,Compostable Bowl,each,300,53.65,13
+2026-09-25,Harborline Wholesale,Bowl Lid,each,300,23.92,6
+2026-09-25,Harborline Wholesale,Sandwich Wrap,each,1000,60.11,9
+2026-09-25,Harborline Wholesale,Fry Boat,each,500,44.65,15
+2026-09-25,Harborline Wholesale,Cold Cup,each,600,66.49,16
+2026-09-25,Harborline Wholesale,Cup Lid,each,600,23.93,14
+2026-09-25,Harborline Wholesale,Side Cup,each,500,24.96,11
+2026-10-02,Midwest Harvest Foods,Chicken Breast,lb,40,119.34,8
+2026-10-02,Harborline Wholesale,Chicken Breast,lb,40,114.64,6
+2026-10-02,Midwest Harvest Foods,Chicken Thigh,lb,40,82.53,4
+2026-10-02,Harborline Wholesale,Chicken Thigh,lb,40,84.50,6
+2026-10-02,Midwest Harvest Foods,Turkey Breast,lb,20,87.93,14
+2026-10-02,Midwest Harvest Foods,Chickpeas,lb,25,27.22,8
+2026-10-02,Harborline Wholesale,Chickpeas,lb,25,27.13,5
+2026-10-02,Midwest Harvest Foods,Jasmine Rice,lb,50,35.23,7
+2026-10-02,Harborline Wholesale,Jasmine Rice,lb,50,35.60,6
+2026-10-02,Midwest Harvest Foods,Quinoa,lb,25,59.91,8
+2026-10-02,Harborline Wholesale,Brioche Bun,each,48,22.25,6
+2026-10-02,Midwest Harvest Foods,Brioche Bun,each,48,22.51,4
+2026-10-02,Harborline Wholesale,Flour Tortilla,each,120,24.97,10
+2026-10-02,Coastal Provisions Co.,Russet Potato,lb,50,23.40,8
+2026-10-02,Harborline Wholesale,Russet Potato,lb,50,21.99,6
+2026-10-02,Coastal Provisions Co.,Sweet Potato,lb,40,33.16,11
+2026-10-02,Coastal Provisions Co.,Romaine,lb,24,35.01,9
+2026-10-02,Harborline Wholesale,Romaine,lb,24,33.20,7
+2026-10-02,Coastal Provisions Co.,Kale,lb,12,25.03,10
+2026-10-02,Coastal Provisions Co.,Tomato,lb,25,38.21,3
+2026-10-02,Harborline Wholesale,Tomato,lb,25,36.43,5
+2026-10-02,Coastal Provisions Co.,Cucumber,lb,20,23.56,17
+2026-10-02,Coastal Provisions Co.,Red Onion,lb,25,19.31,8
+2026-10-02,Harborline Wholesale,Red Onion,lb,25,17.76,6
+2026-10-02,Coastal Provisions Co.,Avocado,each,48,54.73,8
+2026-10-02,Harborline Wholesale,Avocado,each,48,51.24,4
+2026-10-02,Coastal Provisions Co.,Cilantro,lb,6,26.28,14
+2026-10-02,Coastal Provisions Co.,Jalapeño,lb,10,17.46,14
+2026-10-02,Coastal Provisions Co.,Lemon,each,95,32.88,7
+2026-10-02,Harborline Wholesale,Lemon,each,95,30.53,7
+2026-10-02,Midwest Harvest Foods,Cheddar,lb,20,70.46,8
+2026-10-02,Harborline Wholesale,Cheddar,lb,20,71.70,6
+2026-10-02,Harborline Wholesale,Mayonnaise,gal,4,69.91,6
+2026-10-02,Midwest Harvest Foods,Mayonnaise,gal,4,70.70,7
+2026-10-02,Harborline Wholesale,Hot Sauce,gal,4,86.64,14
+2026-10-02,Harborline Wholesale,Teriyaki Sauce,gal,4,65.88,10
+2026-10-02,Harborline Wholesale,Ranch Dressing,gal,4,56.26,7
+2026-10-02,Harborline Wholesale,Hot Honey,gal,1,27.60,15
+2026-10-02,Harborline Wholesale,Olive Oil,gal,6,117.70,8
+2026-10-02,Midwest Harvest Foods,Olive Oil,gal,6,126.64,6
+2026-10-02,Harborline Wholesale,Fryer Oil,gal,35,546.05,14
+2026-10-02,Midwest Harvest Foods,Seasoning Blend,lb,10,61.07,11
+2026-10-02,Midwest Harvest Foods,Chicken Breading,lb,25,45.54,7
+2026-10-02,Harborline Wholesale,Chicken Breading,lb,25,45.16,9
+2026-10-02,Midwest Harvest Foods,Macaroni,lb,20,22.83,16
+2026-10-02,Harborline Wholesale,Cheese Sauce,gal,4,48.45,16
+2026-10-02,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.86,7
+2026-10-02,Harborline Wholesale,Coleslaw Mix,lb,20,25.30,7
+2026-10-02,Harborline Wholesale,Lemonade Concentrate,gal,4,71.03,12
+2026-10-02,Harborline Wholesale,Black Tea,lb,5,41.82,9
+2026-10-02,Harborline Wholesale,Sparkling Water,each,24,9.78,13
+2026-10-02,Harborline Wholesale,Coffee Beans,lb,5,62.15,5
+2026-10-02,Midwest Harvest Foods,Coffee Beans,lb,5,63.29,7
+2026-10-02,Harborline Wholesale,Compostable Bowl,each,300,55.04,8
+2026-10-02,Harborline Wholesale,Bowl Lid,each,300,24.15,12
+2026-10-02,Harborline Wholesale,Sandwich Wrap,each,1000,59.72,13
+2026-10-02,Harborline Wholesale,Fry Boat,each,500,44.89,11
+2026-10-02,Harborline Wholesale,Cold Cup,each,600,66.03,13
+2026-10-02,Harborline Wholesale,Cup Lid,each,600,24.10,16
+2026-10-02,Harborline Wholesale,Side Cup,each,500,25.04,13
+2026-10-09,Midwest Harvest Foods,Chicken Breast,lb,40,118.27,8
+2026-10-09,Harborline Wholesale,Chicken Breast,lb,40,114.57,9
+2026-10-09,Midwest Harvest Foods,Chicken Thigh,lb,40,84.57,10
+2026-10-09,Harborline Wholesale,Chicken Thigh,lb,40,83.19,7
+2026-10-09,Midwest Harvest Foods,Turkey Breast,lb,20,87.66,9
+2026-10-09,Midwest Harvest Foods,Chickpeas,lb,25,27.53,7
+2026-10-09,Harborline Wholesale,Chickpeas,lb,25,27.30,6
+2026-10-09,Midwest Harvest Foods,Jasmine Rice,lb,50,35.76,5
+2026-10-09,Harborline Wholesale,Jasmine Rice,lb,50,34.85,8
+2026-10-09,Midwest Harvest Foods,Quinoa,lb,25,58.82,9
+2026-10-09,Harborline Wholesale,Brioche Bun,each,48,22.38,5
+2026-10-09,Midwest Harvest Foods,Brioche Bun,each,48,22.43,9
+2026-10-09,Harborline Wholesale,Flour Tortilla,each,120,25.45,13
+2026-10-09,Coastal Provisions Co.,Russet Potato,lb,50,23.02,5
+2026-10-09,Harborline Wholesale,Russet Potato,lb,50,21.59,6
+2026-10-09,Coastal Provisions Co.,Sweet Potato,lb,40,33.37,12
+2026-10-09,Coastal Provisions Co.,Romaine,lb,24,35.27,8
+2026-10-09,Harborline Wholesale,Romaine,lb,24,33.14,5
+2026-10-09,Coastal Provisions Co.,Kale,lb,12,24.59,10
+2026-10-09,Coastal Provisions Co.,Tomato,lb,25,38.72,8
+2026-10-09,Harborline Wholesale,Tomato,lb,25,36.46,6
+2026-10-09,Coastal Provisions Co.,Cucumber,lb,20,23.52,17
+2026-10-09,Coastal Provisions Co.,Red Onion,lb,25,19.47,6
+2026-10-09,Harborline Wholesale,Red Onion,lb,25,18.00,4
+2026-10-09,Coastal Provisions Co.,Avocado,each,48,55.08,5
+2026-10-09,Harborline Wholesale,Avocado,each,48,50.81,4
+2026-10-09,Coastal Provisions Co.,Cilantro,lb,6,27.02,8
+2026-10-09,Coastal Provisions Co.,Jalapeño,lb,10,17.66,8
+2026-10-09,Coastal Provisions Co.,Lemon,each,95,32.72,4
+2026-10-09,Harborline Wholesale,Lemon,each,95,30.29,6
+2026-10-09,Midwest Harvest Foods,Cheddar,lb,20,71.87,8
+2026-10-09,Harborline Wholesale,Cheddar,lb,20,71.45,10
+2026-10-09,Harborline Wholesale,Mayonnaise,gal,4,70.17,6
+2026-10-09,Midwest Harvest Foods,Mayonnaise,gal,4,70.51,8
+2026-10-09,Harborline Wholesale,Hot Sauce,gal,4,86.99,13
+2026-10-09,Harborline Wholesale,Teriyaki Sauce,gal,4,66.32,9
+2026-10-09,Harborline Wholesale,Ranch Dressing,gal,4,56.58,14
+2026-10-09,Harborline Wholesale,Hot Honey,gal,1,27.48,15
+2026-10-09,Harborline Wholesale,Olive Oil,gal,6,119.48,6
+2026-10-09,Midwest Harvest Foods,Olive Oil,gal,6,128.59,7
+2026-10-09,Harborline Wholesale,Fryer Oil,gal,35,553.50,16
+2026-10-09,Midwest Harvest Foods,Seasoning Blend,lb,10,61.19,12
+2026-10-09,Midwest Harvest Foods,Chicken Breading,lb,25,46.48,4
+2026-10-09,Harborline Wholesale,Chicken Breading,lb,25,45.39,9
+2026-10-09,Midwest Harvest Foods,Macaroni,lb,20,22.38,12
+2026-10-09,Harborline Wholesale,Cheese Sauce,gal,4,48.97,10
+2026-10-09,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.67,5
+2026-10-09,Harborline Wholesale,Coleslaw Mix,lb,20,24.90,9
+2026-10-09,Harborline Wholesale,Lemonade Concentrate,gal,4,72.05,9
+2026-10-09,Harborline Wholesale,Black Tea,lb,5,42.00,16
+2026-10-09,Harborline Wholesale,Sparkling Water,each,24,9.93,14
+2026-10-09,Harborline Wholesale,Coffee Beans,lb,5,62.04,6
+2026-10-09,Midwest Harvest Foods,Coffee Beans,lb,5,64.27,4
+2026-10-09,Harborline Wholesale,Compostable Bowl,each,300,55.35,12
+2026-10-09,Harborline Wholesale,Bowl Lid,each,300,24.02,17
+2026-10-09,Harborline Wholesale,Sandwich Wrap,each,1000,61.33,11
+2026-10-09,Harborline Wholesale,Fry Boat,each,500,45.52,13
+2026-10-09,Harborline Wholesale,Cold Cup,each,600,66.76,8
+2026-10-09,Harborline Wholesale,Cup Lid,each,600,23.97,17
+2026-10-09,Harborline Wholesale,Side Cup,each,500,25.53,13
+2026-10-16,Midwest Harvest Foods,Chicken Breast,lb,40,121.20,8
+2026-10-16,Harborline Wholesale,Chicken Breast,lb,40,116.35,7
+2026-10-16,Midwest Harvest Foods,Chicken Thigh,lb,40,83.26,6
+2026-10-16,Harborline Wholesale,Chicken Thigh,lb,40,85.03,6
+2026-10-16,Midwest Harvest Foods,Turkey Breast,lb,20,89.30,10
+2026-10-16,Midwest Harvest Foods,Chickpeas,lb,25,27.72,7
+2026-10-16,Harborline Wholesale,Chickpeas,lb,25,27.02,8
+2026-10-16,Midwest Harvest Foods,Jasmine Rice,lb,50,35.50,6
+2026-10-16,Harborline Wholesale,Jasmine Rice,lb,50,35.12,9
+2026-10-16,Midwest Harvest Foods,Quinoa,lb,25,60.17,10
+2026-10-16,Harborline Wholesale,Brioche Bun,each,48,22.43,6
+2026-10-16,Midwest Harvest Foods,Brioche Bun,each,48,22.33,9
+2026-10-16,Harborline Wholesale,Flour Tortilla,each,120,25.25,14
+2026-10-16,Coastal Provisions Co.,Russet Potato,lb,50,23.01,6
+2026-10-16,Harborline Wholesale,Russet Potato,lb,50,21.84,7
+2026-10-16,Coastal Provisions Co.,Sweet Potato,lb,40,32.84,15
+2026-10-16,Coastal Provisions Co.,Romaine,lb,24,35.57,7
+2026-10-16,Harborline Wholesale,Romaine,lb,24,33.08,8
+2026-10-16,Coastal Provisions Co.,Kale,lb,12,24.84,8
+2026-10-16,Coastal Provisions Co.,Tomato,lb,25,38.42,7
+2026-10-16,Harborline Wholesale,Tomato,lb,25,35.87,5
+2026-10-16,Coastal Provisions Co.,Cucumber,lb,20,24.13,14
+2026-10-16,Coastal Provisions Co.,Red Onion,lb,25,18.95,7
+2026-10-16,Harborline Wholesale,Red Onion,lb,25,17.99,8
+2026-10-16,Coastal Provisions Co.,Avocado,each,48,54.12,6
+2026-10-16,Harborline Wholesale,Avocado,each,48,50.43,10
+2026-10-16,Coastal Provisions Co.,Cilantro,lb,6,26.51,12
+2026-10-16,Coastal Provisions Co.,Jalapeño,lb,10,17.73,12
+2026-10-16,Coastal Provisions Co.,Lemon,each,95,32.83,9
+2026-10-16,Harborline Wholesale,Lemon,each,95,31.18,7
+2026-10-16,Midwest Harvest Foods,Cheddar,lb,20,72.89,6
+2026-10-16,Harborline Wholesale,Cheddar,lb,20,72.90,9
+2026-10-16,Harborline Wholesale,Mayonnaise,gal,4,71.44,7
+2026-10-16,Midwest Harvest Foods,Mayonnaise,gal,4,71.52,5
+2026-10-16,Harborline Wholesale,Hot Sauce,gal,4,87.44,13
+2026-10-16,Harborline Wholesale,Teriyaki Sauce,gal,4,65.41,14
+2026-10-16,Harborline Wholesale,Ranch Dressing,gal,4,55.81,9
+2026-10-16,Harborline Wholesale,Hot Honey,gal,1,27.83,9
+2026-10-16,Harborline Wholesale,Olive Oil,gal,6,119.19,6
+2026-10-16,Midwest Harvest Foods,Olive Oil,gal,6,125.65,9
+2026-10-16,Harborline Wholesale,Fryer Oil,gal,35,548.55,14
+2026-10-16,Midwest Harvest Foods,Seasoning Blend,lb,10,62.20,12
+2026-10-16,Midwest Harvest Foods,Chicken Breading,lb,25,45.91,4
+2026-10-16,Harborline Wholesale,Chicken Breading,lb,25,45.84,7
+2026-10-16,Midwest Harvest Foods,Macaroni,lb,20,22.88,9
+2026-10-16,Harborline Wholesale,Cheese Sauce,gal,4,48.94,9
+2026-10-16,Coastal Provisions Co.,Coleslaw Mix,lb,20,27.10,8
+2026-10-16,Harborline Wholesale,Coleslaw Mix,lb,20,24.93,6
+2026-10-16,Harborline Wholesale,Lemonade Concentrate,gal,4,70.99,10
+2026-10-16,Harborline Wholesale,Black Tea,lb,5,43.09,13
+2026-10-16,Harborline Wholesale,Sparkling Water,each,24,9.97,12
+2026-10-16,Harborline Wholesale,Coffee Beans,lb,5,62.61,5
+2026-10-16,Midwest Harvest Foods,Coffee Beans,lb,5,65.04,6
+2026-10-16,Harborline Wholesale,Compostable Bowl,each,300,54.69,18
+2026-10-16,Harborline Wholesale,Bowl Lid,each,300,24.40,14
+2026-10-16,Harborline Wholesale,Sandwich Wrap,each,1000,61.55,10
+2026-10-16,Harborline Wholesale,Fry Boat,each,500,46.03,8
+2026-10-16,Harborline Wholesale,Cold Cup,each,600,67.33,16
+2026-10-16,Harborline Wholesale,Cup Lid,each,600,24.02,16
+2026-10-16,Harborline Wholesale,Side Cup,each,500,25.51,10
+2026-10-23,Midwest Harvest Foods,Chicken Breast,lb,40,119.51,5
+2026-10-23,Harborline Wholesale,Chicken Breast,lb,40,114.21,7
+2026-10-23,Midwest Harvest Foods,Chicken Thigh,lb,40,83.32,8
+2026-10-23,Harborline Wholesale,Chicken Thigh,lb,40,85.08,6
+2026-10-23,Midwest Harvest Foods,Turkey Breast,lb,20,87.66,16
+2026-10-23,Midwest Harvest Foods,Chickpeas,lb,25,27.57,7
+2026-10-23,Harborline Wholesale,Chickpeas,lb,25,27.67,8
+2026-10-23,Midwest Harvest Foods,Jasmine Rice,lb,50,35.07,9
+2026-10-23,Harborline Wholesale,Jasmine Rice,lb,50,35.45,4
+2026-10-23,Midwest Harvest Foods,Quinoa,lb,25,59.26,15
+2026-10-23,Harborline Wholesale,Brioche Bun,each,48,22.65,4
+2026-10-23,Midwest Harvest Foods,Brioche Bun,each,48,22.26,6
+2026-10-23,Harborline Wholesale,Flour Tortilla,each,120,25.53,8
+2026-10-23,Coastal Provisions Co.,Russet Potato,lb,50,23.16,7
+2026-10-23,Harborline Wholesale,Russet Potato,lb,50,21.79,5
+2026-10-23,Coastal Provisions Co.,Sweet Potato,lb,40,33.41,9
+2026-10-23,Coastal Provisions Co.,Romaine,lb,24,35.30,4
+2026-10-23,Harborline Wholesale,Romaine,lb,24,33.04,8
+2026-10-23,Coastal Provisions Co.,Kale,lb,12,24.69,16
+2026-10-23,Coastal Provisions Co.,Tomato,lb,25,38.19,7
+2026-10-23,Harborline Wholesale,Tomato,lb,25,36.01,9
+2026-10-23,Coastal Provisions Co.,Cucumber,lb,20,23.70,16
+2026-10-23,Coastal Provisions Co.,Red Onion,lb,25,19.22,6
+2026-10-23,Harborline Wholesale,Red Onion,lb,25,18.31,5
+2026-10-23,Coastal Provisions Co.,Avocado,each,48,53.93,7
+2026-10-23,Harborline Wholesale,Avocado,each,48,51.70,7
+2026-10-23,Coastal Provisions Co.,Cilantro,lb,6,26.74,8
+2026-10-23,Coastal Provisions Co.,Jalapeño,lb,10,17.54,15
+2026-10-23,Coastal Provisions Co.,Lemon,each,95,32.47,5
+2026-10-23,Harborline Wholesale,Lemon,each,95,31.01,6
+2026-10-23,Midwest Harvest Foods,Cheddar,lb,20,72.33,8
+2026-10-23,Harborline Wholesale,Cheddar,lb,20,70.96,7
+2026-10-23,Harborline Wholesale,Mayonnaise,gal,4,71.86,6
+2026-10-23,Midwest Harvest Foods,Mayonnaise,gal,4,70.46,7
+2026-10-23,Harborline Wholesale,Hot Sauce,gal,4,85.80,8
+2026-10-23,Harborline Wholesale,Teriyaki Sauce,gal,4,64.66,15
+2026-10-23,Harborline Wholesale,Ranch Dressing,gal,4,56.30,11
+2026-10-23,Harborline Wholesale,Hot Honey,gal,1,28.06,14
+2026-10-23,Harborline Wholesale,Olive Oil,gal,6,119.58,9
+2026-10-23,Midwest Harvest Foods,Olive Oil,gal,6,127.10,6
+2026-10-23,Harborline Wholesale,Fryer Oil,gal,35,549.65,14
+2026-10-23,Midwest Harvest Foods,Seasoning Blend,lb,10,60.93,7
+2026-10-23,Midwest Harvest Foods,Chicken Breading,lb,25,45.75,5
+2026-10-23,Harborline Wholesale,Chicken Breading,lb,25,45.32,4
+2026-10-23,Midwest Harvest Foods,Macaroni,lb,20,22.69,9
+2026-10-23,Harborline Wholesale,Cheese Sauce,gal,4,48.67,14
+2026-10-23,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.52,5
+2026-10-23,Harborline Wholesale,Coleslaw Mix,lb,20,25.04,5
+2026-10-23,Harborline Wholesale,Lemonade Concentrate,gal,4,71.24,15
+2026-10-23,Harborline Wholesale,Black Tea,lb,5,41.93,15
+2026-10-23,Harborline Wholesale,Sparkling Water,each,24,9.82,10
+2026-10-23,Harborline Wholesale,Coffee Beans,lb,5,62.42,5
+2026-10-23,Midwest Harvest Foods,Coffee Beans,lb,5,63.50,7
+2026-10-23,Harborline Wholesale,Compostable Bowl,each,300,55.12,12
+2026-10-23,Harborline Wholesale,Bowl Lid,each,300,24.44,15
+2026-10-23,Harborline Wholesale,Sandwich Wrap,each,1000,60.24,8
+2026-10-23,Harborline Wholesale,Fry Boat,each,500,45.57,14
+2026-10-23,Harborline Wholesale,Cold Cup,each,600,66.71,6
+2026-10-23,Harborline Wholesale,Cup Lid,each,600,24.07,9
+2026-10-23,Harborline Wholesale,Side Cup,each,500,25.13,9
+2026-10-30,Midwest Harvest Foods,Chicken Breast,lb,40,117.95,7
+2026-10-30,Harborline Wholesale,Chicken Breast,lb,40,114.51,6
+2026-10-30,Midwest Harvest Foods,Chicken Thigh,lb,40,83.36,7
+2026-10-30,Harborline Wholesale,Chicken Thigh,lb,40,84.49,6
+2026-10-30,Midwest Harvest Foods,Turkey Breast,lb,20,86.35,12
+2026-10-30,Midwest Harvest Foods,Chickpeas,lb,25,26.80,7
+2026-10-30,Harborline Wholesale,Chickpeas,lb,25,26.94,6
+2026-10-30,Midwest Harvest Foods,Jasmine Rice,lb,50,35.42,8
+2026-10-30,Harborline Wholesale,Jasmine Rice,lb,50,34.91,4
+2026-10-30,Midwest Harvest Foods,Quinoa,lb,25,59.18,15
+2026-10-30,Harborline Wholesale,Brioche Bun,each,48,22.25,6
+2026-10-30,Midwest Harvest Foods,Brioche Bun,each,48,22.31,6
+2026-10-30,Harborline Wholesale,Flour Tortilla,each,120,25.11,12
+2026-10-30,Coastal Provisions Co.,Russet Potato,lb,50,23.18,4
+2026-10-30,Harborline Wholesale,Russet Potato,lb,50,21.91,8
+2026-10-30,Coastal Provisions Co.,Sweet Potato,lb,40,32.82,16
+2026-10-30,Coastal Provisions Co.,Romaine,lb,24,35.32,8
+2026-10-30,Harborline Wholesale,Romaine,lb,24,32.84,8
+2026-10-30,Coastal Provisions Co.,Kale,lb,12,25.05,9
+2026-10-30,Coastal Provisions Co.,Tomato,lb,25,38.18,6
+2026-10-30,Harborline Wholesale,Tomato,lb,25,35.85,5
+2026-10-30,Coastal Provisions Co.,Cucumber,lb,20,23.92,16
+2026-10-30,Coastal Provisions Co.,Red Onion,lb,25,19.31,7
+2026-10-30,Harborline Wholesale,Red Onion,lb,25,18.20,6
+2026-10-30,Coastal Provisions Co.,Avocado,each,48,54.00,5
+2026-10-30,Harborline Wholesale,Avocado,each,48,50.49,6
+2026-10-30,Coastal Provisions Co.,Cilantro,lb,6,26.56,9
+2026-10-30,Coastal Provisions Co.,Jalapeño,lb,10,17.71,11
+2026-10-30,Coastal Provisions Co.,Lemon,each,95,32.05,6
+2026-10-30,Harborline Wholesale,Lemon,each,95,30.84,5
+2026-10-30,Midwest Harvest Foods,Cheddar,lb,20,71.52,7
+2026-10-30,Harborline Wholesale,Cheddar,lb,20,72.22,6
+2026-10-30,Harborline Wholesale,Mayonnaise,gal,4,70.98,6
+2026-10-30,Midwest Harvest Foods,Mayonnaise,gal,4,70.38,7
+2026-10-30,Harborline Wholesale,Hot Sauce,gal,4,87.39,17
+2026-10-30,Harborline Wholesale,Teriyaki Sauce,gal,4,65.65,8
+2026-10-30,Harborline Wholesale,Ranch Dressing,gal,4,54.93,15
+2026-10-30,Harborline Wholesale,Hot Honey,gal,1,27.32,7
+2026-10-30,Harborline Wholesale,Olive Oil,gal,6,118.94,5
+2026-10-30,Midwest Harvest Foods,Olive Oil,gal,6,128.40,5
+2026-10-30,Harborline Wholesale,Fryer Oil,gal,35,554.38,15
+2026-10-30,Midwest Harvest Foods,Seasoning Blend,lb,10,62.08,10
+2026-10-30,Midwest Harvest Foods,Chicken Breading,lb,25,45.50,6
+2026-10-30,Harborline Wholesale,Chicken Breading,lb,25,45.33,5
+2026-10-30,Midwest Harvest Foods,Macaroni,lb,20,22.31,16
+2026-10-30,Harborline Wholesale,Cheese Sauce,gal,4,49.58,9
+2026-10-30,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.68,6
+2026-10-30,Harborline Wholesale,Coleslaw Mix,lb,20,25.35,7
+2026-10-30,Harborline Wholesale,Lemonade Concentrate,gal,4,69.93,10
+2026-10-30,Harborline Wholesale,Black Tea,lb,5,42.76,13
+2026-10-30,Harborline Wholesale,Sparkling Water,each,24,9.82,7
+2026-10-30,Harborline Wholesale,Coffee Beans,lb,5,61.00,7
+2026-10-30,Midwest Harvest Foods,Coffee Beans,lb,5,64.75,5
+2026-10-30,Harborline Wholesale,Compostable Bowl,each,300,54.71,12
+2026-10-30,Harborline Wholesale,Bowl Lid,each,300,24.08,9
+2026-10-30,Harborline Wholesale,Sandwich Wrap,each,1000,59.98,11
+2026-10-30,Harborline Wholesale,Fry Boat,each,500,45.87,10
+2026-10-30,Harborline Wholesale,Cold Cup,each,600,66.86,14
+2026-10-30,Harborline Wholesale,Cup Lid,each,600,24.06,16
+2026-10-30,Harborline Wholesale,Side Cup,each,500,25.01,11
+2026-11-06,Midwest Harvest Foods,Chicken Breast,lb,40,116.73,4
+2026-11-06,Harborline Wholesale,Chicken Breast,lb,40,115.06,7
+2026-11-06,Midwest Harvest Foods,Chicken Thigh,lb,40,82.33,6
+2026-11-06,Harborline Wholesale,Chicken Thigh,lb,40,82.42,7
+2026-11-06,Midwest Harvest Foods,Turkey Breast,lb,20,85.92,9
+2026-11-06,Midwest Harvest Foods,Chickpeas,lb,25,26.83,6
+2026-11-06,Harborline Wholesale,Chickpeas,lb,25,26.65,8
+2026-11-06,Midwest Harvest Foods,Jasmine Rice,lb,50,34.56,8
+2026-11-06,Harborline Wholesale,Jasmine Rice,lb,50,35.05,8
+2026-11-06,Midwest Harvest Foods,Quinoa,lb,25,58.94,12
+2026-11-06,Harborline Wholesale,Brioche Bun,each,48,22.36,9
+2026-11-06,Midwest Harvest Foods,Brioche Bun,each,48,22.42,7
+2026-11-06,Harborline Wholesale,Flour Tortilla,each,120,25.43,12
+2026-11-06,Coastal Provisions Co.,Russet Potato,lb,50,22.71,4
+2026-11-06,Harborline Wholesale,Russet Potato,lb,50,21.53,7
+2026-11-06,Coastal Provisions Co.,Sweet Potato,lb,40,32.50,16
+2026-11-06,Coastal Provisions Co.,Romaine,lb,24,35.30,7
+2026-11-06,Harborline Wholesale,Romaine,lb,24,33.23,6
+2026-11-06,Coastal Provisions Co.,Kale,lb,12,24.49,16
+2026-11-06,Coastal Provisions Co.,Tomato,lb,25,37.58,6
+2026-11-06,Harborline Wholesale,Tomato,lb,25,35.83,7
+2026-11-06,Coastal Provisions Co.,Cucumber,lb,20,23.49,14
+2026-11-06,Coastal Provisions Co.,Red Onion,lb,25,18.77,6
+2026-11-06,Harborline Wholesale,Red Onion,lb,25,17.62,8
+2026-11-06,Coastal Provisions Co.,Avocado,each,48,53.81,4
+2026-11-06,Harborline Wholesale,Avocado,each,48,51.23,8
+2026-11-06,Coastal Provisions Co.,Cilantro,lb,6,26.59,13
+2026-11-06,Coastal Provisions Co.,Jalapeño,lb,10,17.53,17
+2026-11-06,Coastal Provisions Co.,Lemon,each,95,32.27,4
+2026-11-06,Harborline Wholesale,Lemon,each,95,30.64,8
+2026-11-06,Midwest Harvest Foods,Cheddar,lb,20,70.78,8
+2026-11-06,Harborline Wholesale,Cheddar,lb,20,71.39,7
+2026-11-06,Harborline Wholesale,Mayonnaise,gal,4,70.30,7
+2026-11-06,Midwest Harvest Foods,Mayonnaise,gal,4,70.66,5
+2026-11-06,Harborline Wholesale,Hot Sauce,gal,4,86.10,9
+2026-11-06,Harborline Wholesale,Teriyaki Sauce,gal,4,65.52,17
+2026-11-06,Harborline Wholesale,Ranch Dressing,gal,4,54.71,14
+2026-11-06,Harborline Wholesale,Hot Honey,gal,1,27.50,7
+2026-11-06,Harborline Wholesale,Olive Oil,gal,6,119.00,7
+2026-11-06,Midwest Harvest Foods,Olive Oil,gal,6,124.89,7
+2026-11-06,Harborline Wholesale,Fryer Oil,gal,35,553.28,11
+2026-11-06,Midwest Harvest Foods,Seasoning Blend,lb,10,61.94,10
+2026-11-06,Midwest Harvest Foods,Chicken Breading,lb,25,45.29,6
+2026-11-06,Harborline Wholesale,Chicken Breading,lb,25,45.20,6
+2026-11-06,Midwest Harvest Foods,Macaroni,lb,20,22.57,11
+2026-11-06,Harborline Wholesale,Cheese Sauce,gal,4,48.40,16
+2026-11-06,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.49,7
+2026-11-06,Harborline Wholesale,Coleslaw Mix,lb,20,25.20,6
+2026-11-06,Harborline Wholesale,Lemonade Concentrate,gal,4,71.52,15
+2026-11-06,Harborline Wholesale,Black Tea,lb,5,42.25,8
+2026-11-06,Harborline Wholesale,Sparkling Water,each,24,9.99,8
+2026-11-06,Harborline Wholesale,Coffee Beans,lb,5,60.49,5
+2026-11-06,Midwest Harvest Foods,Coffee Beans,lb,5,63.65,6
+2026-11-06,Harborline Wholesale,Compostable Bowl,each,300,54.40,9
+2026-11-06,Harborline Wholesale,Bowl Lid,each,300,23.90,8
+2026-11-06,Harborline Wholesale,Sandwich Wrap,each,1000,60.51,16
+2026-11-06,Harborline Wholesale,Fry Boat,each,500,45.25,10
+2026-11-06,Harborline Wholesale,Cold Cup,each,600,66.69,16
+2026-11-06,Harborline Wholesale,Cup Lid,each,600,23.91,11
+2026-11-06,Harborline Wholesale,Side Cup,each,500,24.74,10
+2026-11-13,Midwest Harvest Foods,Chicken Breast,lb,40,117.59,4
+2026-11-13,Harborline Wholesale,Chicken Breast,lb,40,115.07,5
+2026-11-13,Midwest Harvest Foods,Chicken Thigh,lb,40,83.22,6
+2026-11-13,Harborline Wholesale,Chicken Thigh,lb,40,83.54,4
+2026-11-13,Midwest Harvest Foods,Turkey Breast,lb,20,86.96,12
+2026-11-13,Midwest Harvest Foods,Chickpeas,lb,25,26.73,9
+2026-11-13,Harborline Wholesale,Chickpeas,lb,25,26.69,8
+2026-11-13,Midwest Harvest Foods,Jasmine Rice,lb,50,35.05,7
+2026-11-13,Harborline Wholesale,Jasmine Rice,lb,50,34.51,8
+2026-11-13,Midwest Harvest Foods,Quinoa,lb,25,58.37,16
+2026-11-13,Harborline Wholesale,Brioche Bun,each,48,22.15,7
+2026-11-13,Midwest Harvest Foods,Brioche Bun,each,48,21.87,7
+2026-11-13,Harborline Wholesale,Flour Tortilla,each,120,25.12,7
+2026-11-13,Coastal Provisions Co.,Russet Potato,lb,50,22.95,5
+2026-11-13,Harborline Wholesale,Russet Potato,lb,50,21.61,6
+2026-11-13,Coastal Provisions Co.,Sweet Potato,lb,40,32.43,8
+2026-11-13,Coastal Provisions Co.,Romaine,lb,24,34.60,4
+2026-11-13,Harborline Wholesale,Romaine,lb,24,32.60,7
+2026-11-13,Coastal Provisions Co.,Kale,lb,12,24.51,8
+2026-11-13,Coastal Provisions Co.,Tomato,lb,25,38.26,8
+2026-11-13,Harborline Wholesale,Tomato,lb,25,35.14,5
+2026-11-13,Coastal Provisions Co.,Cucumber,lb,20,23.24,13
+2026-11-13,Coastal Provisions Co.,Red Onion,lb,25,19.14,7
+2026-11-13,Harborline Wholesale,Red Onion,lb,25,17.60,8
+2026-11-13,Coastal Provisions Co.,Avocado,each,48,53.71,9
+2026-11-13,Harborline Wholesale,Avocado,each,48,50.41,4
+2026-11-13,Coastal Provisions Co.,Cilantro,lb,6,25.97,15
+2026-11-13,Coastal Provisions Co.,Jalapeño,lb,10,17.23,9
+2026-11-13,Coastal Provisions Co.,Lemon,each,95,32.52,5
+2026-11-13,Harborline Wholesale,Lemon,each,95,29.84,4
+2026-11-13,Midwest Harvest Foods,Cheddar,lb,20,71.71,7
+2026-11-13,Harborline Wholesale,Cheddar,lb,20,70.62,4
+2026-11-13,Harborline Wholesale,Mayonnaise,gal,4,69.50,7
+2026-11-13,Midwest Harvest Foods,Mayonnaise,gal,4,70.00,8
+2026-11-13,Harborline Wholesale,Hot Sauce,gal,4,86.36,13
+2026-11-13,Harborline Wholesale,Teriyaki Sauce,gal,4,64.02,7
+2026-11-13,Harborline Wholesale,Ranch Dressing,gal,4,55.11,11
+2026-11-13,Harborline Wholesale,Hot Honey,gal,1,27.69,11
+2026-11-13,Harborline Wholesale,Olive Oil,gal,6,119.06,8
+2026-11-13,Midwest Harvest Foods,Olive Oil,gal,6,123.88,6
+2026-11-13,Harborline Wholesale,Fryer Oil,gal,35,536.87,10
+2026-11-13,Midwest Harvest Foods,Seasoning Blend,lb,10,60.87,9
+2026-11-13,Midwest Harvest Foods,Chicken Breading,lb,25,45.91,8
+2026-11-13,Harborline Wholesale,Chicken Breading,lb,25,44.99,8
+2026-11-13,Midwest Harvest Foods,Macaroni,lb,20,21.99,10
+2026-11-13,Harborline Wholesale,Cheese Sauce,gal,4,48.22,16
+2026-11-13,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.50,6
+2026-11-13,Harborline Wholesale,Coleslaw Mix,lb,20,24.56,7
+2026-11-13,Harborline Wholesale,Lemonade Concentrate,gal,4,69.83,8
+2026-11-13,Harborline Wholesale,Black Tea,lb,5,42.24,17
+2026-11-13,Harborline Wholesale,Sparkling Water,each,24,9.90,13
+2026-11-13,Harborline Wholesale,Coffee Beans,lb,5,60.12,9
+2026-11-13,Midwest Harvest Foods,Coffee Beans,lb,5,63.94,5
+2026-11-13,Harborline Wholesale,Compostable Bowl,each,300,53.12,7
+2026-11-13,Harborline Wholesale,Bowl Lid,each,300,23.92,16
+2026-11-13,Harborline Wholesale,Sandwich Wrap,each,1000,59.08,13
+2026-11-13,Harborline Wholesale,Fry Boat,each,500,44.82,9
+2026-11-13,Harborline Wholesale,Cold Cup,each,600,66.48,15
+2026-11-13,Harborline Wholesale,Cup Lid,each,600,23.86,8
+2026-11-13,Harborline Wholesale,Side Cup,each,500,25.09,14
+2026-11-20,Midwest Harvest Foods,Chicken Breast,lb,40,116.83,5
+2026-11-20,Harborline Wholesale,Chicken Breast,lb,40,115.06,5
+2026-11-20,Midwest Harvest Foods,Chicken Thigh,lb,40,82.42,6
+2026-11-20,Harborline Wholesale,Chicken Thigh,lb,40,81.65,7
+2026-11-20,Midwest Harvest Foods,Turkey Breast,lb,20,86.01,13
+2026-11-20,Midwest Harvest Foods,Chickpeas,lb,25,26.45,10
+2026-11-20,Harborline Wholesale,Chickpeas,lb,25,26.60,5
+2026-11-20,Midwest Harvest Foods,Jasmine Rice,lb,50,34.51,6
+2026-11-20,Harborline Wholesale,Jasmine Rice,lb,50,34.41,6
+2026-11-20,Midwest Harvest Foods,Quinoa,lb,25,59.05,15
+2026-11-20,Harborline Wholesale,Brioche Bun,each,48,22.03,9
+2026-11-20,Midwest Harvest Foods,Brioche Bun,each,48,21.70,5
+2026-11-20,Harborline Wholesale,Flour Tortilla,each,120,25.04,17
+2026-11-20,Coastal Provisions Co.,Russet Potato,lb,50,22.65,9
+2026-11-20,Harborline Wholesale,Russet Potato,lb,50,21.54,5
+2026-11-20,Coastal Provisions Co.,Sweet Potato,lb,40,32.91,15
+2026-11-20,Coastal Provisions Co.,Romaine,lb,24,34.74,8
+2026-11-20,Harborline Wholesale,Romaine,lb,24,32.85,6
+2026-11-20,Coastal Provisions Co.,Kale,lb,12,24.50,12
+2026-11-20,Coastal Provisions Co.,Tomato,lb,25,38.01,4
+2026-11-20,Harborline Wholesale,Tomato,lb,25,34.95,6
+2026-11-20,Coastal Provisions Co.,Cucumber,lb,20,23.43,7
+2026-11-20,Coastal Provisions Co.,Red Onion,lb,25,18.63,7
+2026-11-20,Harborline Wholesale,Red Onion,lb,25,17.51,9
+2026-11-20,Coastal Provisions Co.,Avocado,each,48,52.73,6
+2026-11-20,Harborline Wholesale,Avocado,each,48,50.41,8
+2026-11-20,Coastal Provisions Co.,Cilantro,lb,6,26.19,13
+2026-11-20,Coastal Provisions Co.,Jalapeño,lb,10,17.28,11
+2026-11-20,Coastal Provisions Co.,Lemon,each,95,31.59,9
+2026-11-20,Harborline Wholesale,Lemon,each,95,30.00,8
+2026-11-20,Midwest Harvest Foods,Cheddar,lb,20,70.71,8
+2026-11-20,Harborline Wholesale,Cheddar,lb,20,69.60,4
+2026-11-20,Harborline Wholesale,Mayonnaise,gal,4,70.37,7
+2026-11-20,Midwest Harvest Foods,Mayonnaise,gal,4,69.52,7
+2026-11-20,Harborline Wholesale,Hot Sauce,gal,4,84.62,16
+2026-11-20,Harborline Wholesale,Teriyaki Sauce,gal,4,63.61,8
+2026-11-20,Harborline Wholesale,Ranch Dressing,gal,4,54.55,13
+2026-11-20,Harborline Wholesale,Hot Honey,gal,1,26.92,17
+2026-11-20,Harborline Wholesale,Olive Oil,gal,6,118.17,4
+2026-11-20,Midwest Harvest Foods,Olive Oil,gal,6,124.11,7
+2026-11-20,Harborline Wholesale,Fryer Oil,gal,35,549.03,14
+2026-11-20,Midwest Harvest Foods,Seasoning Blend,lb,10,60.35,14
+2026-11-20,Midwest Harvest Foods,Chicken Breading,lb,25,44.76,7
+2026-11-20,Harborline Wholesale,Chicken Breading,lb,25,45.15,4
+2026-11-20,Midwest Harvest Foods,Macaroni,lb,20,22.34,12
+2026-11-20,Harborline Wholesale,Cheese Sauce,gal,4,47.93,15
+2026-11-20,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.42,8
+2026-11-20,Harborline Wholesale,Coleslaw Mix,lb,20,24.32,8
+2026-11-20,Harborline Wholesale,Lemonade Concentrate,gal,4,69.08,12
+2026-11-20,Harborline Wholesale,Black Tea,lb,5,41.85,13
+2026-11-20,Harborline Wholesale,Sparkling Water,each,24,9.63,8
+2026-11-20,Harborline Wholesale,Coffee Beans,lb,5,60.66,5
+2026-11-20,Midwest Harvest Foods,Coffee Beans,lb,5,62.52,5
+2026-11-20,Harborline Wholesale,Compostable Bowl,each,300,52.97,16
+2026-11-20,Harborline Wholesale,Bowl Lid,each,300,23.93,8
+2026-11-20,Harborline Wholesale,Sandwich Wrap,each,1000,60.16,8
+2026-11-20,Harborline Wholesale,Fry Boat,each,500,44.48,15
+2026-11-20,Harborline Wholesale,Cold Cup,each,600,65.80,12
+2026-11-20,Harborline Wholesale,Cup Lid,each,600,24.06,16
+2026-11-20,Harborline Wholesale,Side Cup,each,500,25.04,15
+2026-11-27,Midwest Harvest Foods,Chicken Breast,lb,40,116.45,6
+2026-11-27,Harborline Wholesale,Chicken Breast,lb,40,112.82,7
+2026-11-27,Midwest Harvest Foods,Chicken Thigh,lb,40,83.02,8
+2026-11-27,Harborline Wholesale,Chicken Thigh,lb,40,82.31,9
+2026-11-27,Midwest Harvest Foods,Turkey Breast,lb,20,85.26,15
+2026-11-27,Midwest Harvest Foods,Chickpeas,lb,25,26.44,4
+2026-11-27,Harborline Wholesale,Chickpeas,lb,25,26.32,8
+2026-11-27,Midwest Harvest Foods,Jasmine Rice,lb,50,35.07,7
+2026-11-27,Harborline Wholesale,Jasmine Rice,lb,50,34.83,5
+2026-11-27,Midwest Harvest Foods,Quinoa,lb,25,57.23,16
+2026-11-27,Harborline Wholesale,Brioche Bun,each,48,21.87,5
+2026-11-27,Midwest Harvest Foods,Brioche Bun,each,48,21.80,5
+2026-11-27,Harborline Wholesale,Flour Tortilla,each,120,24.73,14
+2026-11-27,Coastal Provisions Co.,Russet Potato,lb,50,22.60,6
+2026-11-27,Harborline Wholesale,Russet Potato,lb,50,21.24,10
+2026-11-27,Coastal Provisions Co.,Sweet Potato,lb,40,32.43,8
+2026-11-27,Coastal Provisions Co.,Romaine,lb,24,34.28,7
+2026-11-27,Harborline Wholesale,Romaine,lb,24,32.81,9
+2026-11-27,Coastal Provisions Co.,Kale,lb,12,24.20,15
+2026-11-27,Coastal Provisions Co.,Tomato,lb,25,37.06,8
+2026-11-27,Harborline Wholesale,Tomato,lb,25,35.82,8
+2026-11-27,Coastal Provisions Co.,Cucumber,lb,20,23.54,10
+2026-11-27,Coastal Provisions Co.,Red Onion,lb,25,18.83,5
+2026-11-27,Harborline Wholesale,Red Onion,lb,25,17.90,8
+2026-11-27,Coastal Provisions Co.,Avocado,each,48,53.76,7
+2026-11-27,Harborline Wholesale,Avocado,each,48,50.15,6
+2026-11-27,Coastal Provisions Co.,Cilantro,lb,6,25.85,13
+2026-11-27,Coastal Provisions Co.,Jalapeño,lb,10,17.40,11
+2026-11-27,Coastal Provisions Co.,Lemon,each,95,31.86,8
+2026-11-27,Harborline Wholesale,Lemon,each,95,29.74,9
+2026-11-27,Midwest Harvest Foods,Cheddar,lb,20,71.07,7
+2026-11-27,Harborline Wholesale,Cheddar,lb,20,71.09,4
+2026-11-27,Harborline Wholesale,Mayonnaise,gal,4,70.14,8
+2026-11-27,Midwest Harvest Foods,Mayonnaise,gal,4,70.33,9
+2026-11-27,Harborline Wholesale,Hot Sauce,gal,4,84.47,10
+2026-11-27,Harborline Wholesale,Teriyaki Sauce,gal,4,64.20,15
+2026-11-27,Harborline Wholesale,Ranch Dressing,gal,4,55.10,9
+2026-11-27,Harborline Wholesale,Hot Honey,gal,1,27.42,12
+2026-11-27,Harborline Wholesale,Olive Oil,gal,6,117.22,7
+2026-11-27,Midwest Harvest Foods,Olive Oil,gal,6,124.52,6
+2026-11-27,Harborline Wholesale,Fryer Oil,gal,35,540.51,15
+2026-11-27,Midwest Harvest Foods,Seasoning Blend,lb,10,60.03,9
+2026-11-27,Midwest Harvest Foods,Chicken Breading,lb,25,45.09,6
+2026-11-27,Harborline Wholesale,Chicken Breading,lb,25,45.17,6
+2026-11-27,Midwest Harvest Foods,Macaroni,lb,20,22.33,9
+2026-11-27,Harborline Wholesale,Cheese Sauce,gal,4,48.18,10
+2026-11-27,Coastal Provisions Co.,Coleslaw Mix,lb,20,25.78,5
+2026-11-27,Harborline Wholesale,Coleslaw Mix,lb,20,24.38,6
+2026-11-27,Harborline Wholesale,Lemonade Concentrate,gal,4,69.09,14
+2026-11-27,Harborline Wholesale,Black Tea,lb,5,42.11,12
+2026-11-27,Harborline Wholesale,Sparkling Water,each,24,9.82,14
+2026-11-27,Harborline Wholesale,Coffee Beans,lb,5,59.42,5
+2026-11-27,Midwest Harvest Foods,Coffee Beans,lb,5,62.83,5
+2026-11-27,Harborline Wholesale,Compostable Bowl,each,300,53.77,10
+2026-11-27,Harborline Wholesale,Bowl Lid,each,300,23.83,16
+2026-11-27,Harborline Wholesale,Sandwich Wrap,each,1000,58.60,8
+2026-11-27,Harborline Wholesale,Fry Boat,each,500,44.02,12
+2026-11-27,Harborline Wholesale,Cold Cup,each,600,64.92,15
+2026-11-27,Harborline Wholesale,Cup Lid,each,600,23.78,13
+2026-11-27,Harborline Wholesale,Side Cup,each,500,24.86,7
+2026-12-04,Midwest Harvest Foods,Chicken Breast,lb,40,115.50,6
+2026-12-04,Harborline Wholesale,Chicken Breast,lb,40,112.30,4
+2026-12-04,Midwest Harvest Foods,Chicken Thigh,lb,40,82.90,8
+2026-12-04,Harborline Wholesale,Chicken Thigh,lb,40,83.33,9
+2026-12-04,Midwest Harvest Foods,Turkey Breast,lb,20,85.25,10
+2026-12-04,Midwest Harvest Foods,Chickpeas,lb,25,26.66,7
+2026-12-04,Harborline Wholesale,Chickpeas,lb,25,26.70,5
+2026-12-04,Midwest Harvest Foods,Jasmine Rice,lb,50,34.14,6
+2026-12-04,Harborline Wholesale,Jasmine Rice,lb,50,34.33,8
+2026-12-04,Midwest Harvest Foods,Quinoa,lb,25,57.77,13
+2026-12-04,Harborline Wholesale,Brioche Bun,each,48,22.09,5
+2026-12-04,Midwest Harvest Foods,Brioche Bun,each,48,21.99,9
+2026-12-04,Harborline Wholesale,Flour Tortilla,each,120,24.61,10
+2026-12-04,Coastal Provisions Co.,Russet Potato,lb,50,22.42,4
+2026-12-04,Harborline Wholesale,Russet Potato,lb,50,21.62,9
+2026-12-04,Coastal Provisions Co.,Sweet Potato,lb,40,32.25,15
+2026-12-04,Coastal Provisions Co.,Romaine,lb,24,33.93,7
+2026-12-04,Harborline Wholesale,Romaine,lb,24,32.80,6
+2026-12-04,Coastal Provisions Co.,Kale,lb,12,24.42,11
+2026-12-04,Coastal Provisions Co.,Tomato,lb,25,37.07,6
+2026-12-04,Harborline Wholesale,Tomato,lb,25,35.49,4
+2026-12-04,Coastal Provisions Co.,Cucumber,lb,20,23.17,13
+2026-12-04,Coastal Provisions Co.,Red Onion,lb,25,18.55,7
+2026-12-04,Harborline Wholesale,Red Onion,lb,25,17.92,7
+2026-12-04,Coastal Provisions Co.,Avocado,each,48,53.53,7
+2026-12-04,Harborline Wholesale,Avocado,each,48,49.55,6
+2026-12-04,Coastal Provisions Co.,Cilantro,lb,6,26.41,15
+2026-12-04,Coastal Provisions Co.,Jalapeño,lb,10,17.32,17
+2026-12-04,Coastal Provisions Co.,Lemon,each,95,32.36,6
+2026-12-04,Harborline Wholesale,Lemon,each,95,29.62,6
+2026-12-04,Midwest Harvest Foods,Cheddar,lb,20,70.28,4
+2026-12-04,Harborline Wholesale,Cheddar,lb,20,69.78,6
+2026-12-04,Harborline Wholesale,Mayonnaise,gal,4,70.10,6
+2026-12-04,Midwest Harvest Foods,Mayonnaise,gal,4,70.57,5
+2026-12-04,Harborline Wholesale,Hot Sauce,gal,4,84.95,7
+2026-12-04,Harborline Wholesale,Teriyaki Sauce,gal,4,63.72,8
+2026-12-04,Harborline Wholesale,Ranch Dressing,gal,4,54.43,16
+2026-12-04,Harborline Wholesale,Hot Honey,gal,1,27.33,8
+2026-12-04,Harborline Wholesale,Olive Oil,gal,6,118.02,5
+2026-12-04,Midwest Harvest Foods,Olive Oil,gal,6,123.10,4
+2026-12-04,Harborline Wholesale,Fryer Oil,gal,35,541.91,12
+2026-12-04,Midwest Harvest Foods,Seasoning Blend,lb,10,59.50,14
+2026-12-04,Midwest Harvest Foods,Chicken Breading,lb,25,45.03,10
+2026-12-04,Harborline Wholesale,Chicken Breading,lb,25,45.05,3
+2026-12-04,Midwest Harvest Foods,Macaroni,lb,20,22.27,16
+2026-12-04,Harborline Wholesale,Cheese Sauce,gal,4,48.96,9
+2026-12-04,Coastal Provisions Co.,Coleslaw Mix,lb,20,25.85,7
+2026-12-04,Harborline Wholesale,Coleslaw Mix,lb,20,24.41,7
+2026-12-04,Harborline Wholesale,Lemonade Concentrate,gal,4,69.33,10
+2026-12-04,Harborline Wholesale,Black Tea,lb,5,41.27,16
+2026-12-04,Harborline Wholesale,Sparkling Water,each,24,9.62,16
+2026-12-04,Harborline Wholesale,Coffee Beans,lb,5,59.59,7
+2026-12-04,Midwest Harvest Foods,Coffee Beans,lb,5,63.54,8
+2026-12-04,Harborline Wholesale,Compostable Bowl,each,300,53.98,15
+2026-12-04,Harborline Wholesale,Bowl Lid,each,300,23.88,12
+2026-12-04,Harborline Wholesale,Sandwich Wrap,each,1000,58.62,13
+2026-12-04,Harborline Wholesale,Fry Boat,each,500,44.44,10
+2026-12-04,Harborline Wholesale,Cold Cup,each,600,65.19,12
+2026-12-04,Harborline Wholesale,Cup Lid,each,600,24.00,11
+2026-12-04,Harborline Wholesale,Side Cup,each,500,24.76,14
+2026-12-11,Midwest Harvest Foods,Chicken Breast,lb,40,132.42,8
+2026-12-11,Harborline Wholesale,Chicken Breast,lb,40,127.61,6
+2026-12-11,Midwest Harvest Foods,Chicken Thigh,lb,40,83.64,6
+2026-12-11,Harborline Wholesale,Chicken Thigh,lb,40,82.56,6
+2026-12-11,Midwest Harvest Foods,Turkey Breast,lb,20,86.14,9
+2026-12-11,Midwest Harvest Foods,Chickpeas,lb,25,26.89,8
+2026-12-11,Harborline Wholesale,Chickpeas,lb,25,26.97,3
+2026-12-11,Midwest Harvest Foods,Jasmine Rice,lb,50,34.27,7
+2026-12-11,Harborline Wholesale,Jasmine Rice,lb,50,35.04,5
+2026-12-11,Midwest Harvest Foods,Quinoa,lb,25,58.10,8
+2026-12-11,Harborline Wholesale,Brioche Bun,each,48,21.69,5
+2026-12-11,Midwest Harvest Foods,Brioche Bun,each,48,21.66,5
+2026-12-11,Harborline Wholesale,Flour Tortilla,each,120,24.92,13
+2026-12-11,Coastal Provisions Co.,Russet Potato,lb,50,23.12,8
+2026-12-11,Harborline Wholesale,Russet Potato,lb,50,21.20,6
+2026-12-11,Coastal Provisions Co.,Sweet Potato,lb,40,32.39,8
+2026-12-11,Coastal Provisions Co.,Romaine,lb,24,40.94,8
+2026-12-11,Harborline Wholesale,Romaine,lb,24,38.08,7
+2026-12-11,Coastal Provisions Co.,Kale,lb,12,24.47,14
+2026-12-11,Coastal Provisions Co.,Tomato,lb,25,37.58,7
+2026-12-11,Harborline Wholesale,Tomato,lb,25,35.03,7
+2026-12-11,Coastal Provisions Co.,Cucumber,lb,20,23.16,18
+2026-12-11,Coastal Provisions Co.,Red Onion,lb,25,18.97,7
+2026-12-11,Harborline Wholesale,Red Onion,lb,25,17.74,7
+2026-12-11,Coastal Provisions Co.,Avocado,each,48,70.88,7
+2026-12-11,Harborline Wholesale,Avocado,each,48,67.05,9
+2026-12-11,Coastal Provisions Co.,Cilantro,lb,6,25.91,13
+2026-12-11,Coastal Provisions Co.,Jalapeño,lb,10,17.57,7
+2026-12-11,Coastal Provisions Co.,Lemon,each,95,31.78,9
+2026-12-11,Harborline Wholesale,Lemon,each,95,30.55,9
+2026-12-11,Midwest Harvest Foods,Cheddar,lb,20,69.58,7
+2026-12-11,Harborline Wholesale,Cheddar,lb,20,70.38,4
+2026-12-11,Harborline Wholesale,Mayonnaise,gal,4,69.10,5
+2026-12-11,Midwest Harvest Foods,Mayonnaise,gal,4,70.39,6
+2026-12-11,Harborline Wholesale,Hot Sauce,gal,4,85.08,15
+2026-12-11,Harborline Wholesale,Teriyaki Sauce,gal,4,64.67,13
+2026-12-11,Harborline Wholesale,Ranch Dressing,gal,4,54.59,15
+2026-12-11,Harborline Wholesale,Hot Honey,gal,1,27.44,17
+2026-12-11,Harborline Wholesale,Olive Oil,gal,6,144.54,8
+2026-12-11,Midwest Harvest Foods,Olive Oil,gal,6,155.61,9
+2026-12-11,Harborline Wholesale,Fryer Oil,gal,35,548.01,10
+2026-12-11,Midwest Harvest Foods,Seasoning Blend,lb,10,60.04,11
+2026-12-11,Midwest Harvest Foods,Chicken Breading,lb,25,44.99,4
+2026-12-11,Harborline Wholesale,Chicken Breading,lb,25,44.57,4
+2026-12-11,Midwest Harvest Foods,Macaroni,lb,20,22.03,10
+2026-12-11,Harborline Wholesale,Cheese Sauce,gal,4,48.22,16
+2026-12-11,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.25,6
+2026-12-11,Harborline Wholesale,Coleslaw Mix,lb,20,24.88,4
+2026-12-11,Harborline Wholesale,Lemonade Concentrate,gal,4,70.49,9
+2026-12-11,Harborline Wholesale,Black Tea,lb,5,41.07,10
+2026-12-11,Harborline Wholesale,Sparkling Water,each,24,9.70,12
+2026-12-11,Harborline Wholesale,Coffee Beans,lb,5,67.97,5
+2026-12-11,Midwest Harvest Foods,Coffee Beans,lb,5,71.42,4
+2026-12-11,Harborline Wholesale,Compostable Bowl,each,300,53.40,13
+2026-12-11,Harborline Wholesale,Bowl Lid,each,300,23.49,9
+2026-12-11,Harborline Wholesale,Sandwich Wrap,each,1000,59.30,15
+2026-12-11,Harborline Wholesale,Fry Boat,each,500,43.97,11
+2026-12-11,Harborline Wholesale,Cold Cup,each,600,66.26,16
+2026-12-11,Harborline Wholesale,Cup Lid,each,600,24.00,15
+2026-12-11,Harborline Wholesale,Side Cup,each,500,24.58,14
+2026-12-18,Midwest Harvest Foods,Chicken Breast,lb,40,134.50,6
+2026-12-18,Harborline Wholesale,Chicken Breast,lb,40,128.99,8
+2026-12-18,Midwest Harvest Foods,Chicken Thigh,lb,40,83.90,7
+2026-12-18,Harborline Wholesale,Chicken Thigh,lb,40,82.87,9
+2026-12-18,Midwest Harvest Foods,Turkey Breast,lb,20,87.34,12
+2026-12-18,Midwest Harvest Foods,Chickpeas,lb,25,26.84,5
+2026-12-18,Harborline Wholesale,Chickpeas,lb,25,27.13,6
+2026-12-18,Midwest Harvest Foods,Jasmine Rice,lb,50,34.86,7
+2026-12-18,Harborline Wholesale,Jasmine Rice,lb,50,35.01,8
+2026-12-18,Midwest Harvest Foods,Quinoa,lb,25,58.52,13
+2026-12-18,Harborline Wholesale,Brioche Bun,each,48,22.19,7
+2026-12-18,Midwest Harvest Foods,Brioche Bun,each,48,21.69,4
+2026-12-18,Harborline Wholesale,Flour Tortilla,each,120,25.25,11
+2026-12-18,Coastal Provisions Co.,Russet Potato,lb,50,23.15,5
+2026-12-18,Harborline Wholesale,Russet Potato,lb,50,21.74,9
+2026-12-18,Coastal Provisions Co.,Sweet Potato,lb,40,32.48,9
+2026-12-18,Coastal Provisions Co.,Romaine,lb,24,41.41,8
+2026-12-18,Harborline Wholesale,Romaine,lb,24,38.10,5
+2026-12-18,Coastal Provisions Co.,Kale,lb,12,24.19,11
+2026-12-18,Coastal Provisions Co.,Tomato,lb,25,37.86,7
+2026-12-18,Harborline Wholesale,Tomato,lb,25,35.62,6
+2026-12-18,Coastal Provisions Co.,Cucumber,lb,20,23.61,7
+2026-12-18,Coastal Provisions Co.,Red Onion,lb,25,18.72,7
+2026-12-18,Harborline Wholesale,Red Onion,lb,25,17.93,5
+2026-12-18,Coastal Provisions Co.,Avocado,each,48,71.09,5
+2026-12-18,Harborline Wholesale,Avocado,each,48,65.76,8
+2026-12-18,Coastal Provisions Co.,Cilantro,lb,6,25.99,14
+2026-12-18,Coastal Provisions Co.,Jalapeño,lb,10,17.49,11
+2026-12-18,Coastal Provisions Co.,Lemon,each,95,32.12,8
+2026-12-18,Harborline Wholesale,Lemon,each,95,30.60,9
+2026-12-18,Midwest Harvest Foods,Cheddar,lb,20,71.75,6
+2026-12-18,Harborline Wholesale,Cheddar,lb,20,69.85,7
+2026-12-18,Harborline Wholesale,Mayonnaise,gal,4,70.14,8
+2026-12-18,Midwest Harvest Foods,Mayonnaise,gal,4,70.51,6
+2026-12-18,Harborline Wholesale,Hot Sauce,gal,4,85.52,14
+2026-12-18,Harborline Wholesale,Teriyaki Sauce,gal,4,64.33,10
+2026-12-18,Harborline Wholesale,Ranch Dressing,gal,4,54.68,12
+2026-12-18,Harborline Wholesale,Hot Honey,gal,1,27.33,16
+2026-12-18,Harborline Wholesale,Olive Oil,gal,6,147.54,7
+2026-12-18,Midwest Harvest Foods,Olive Oil,gal,6,153.40,8
+2026-12-18,Harborline Wholesale,Fryer Oil,gal,35,543.00,11
+2026-12-18,Midwest Harvest Foods,Seasoning Blend,lb,10,60.83,12
+2026-12-18,Midwest Harvest Foods,Chicken Breading,lb,25,45.54,9
+2026-12-18,Harborline Wholesale,Chicken Breading,lb,25,44.92,8
+2026-12-18,Midwest Harvest Foods,Macaroni,lb,20,22.61,13
+2026-12-18,Harborline Wholesale,Cheese Sauce,gal,4,47.99,11
+2026-12-18,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.22,8
+2026-12-18,Harborline Wholesale,Coleslaw Mix,lb,20,24.64,6
+2026-12-18,Harborline Wholesale,Lemonade Concentrate,gal,4,69.91,17
+2026-12-18,Harborline Wholesale,Black Tea,lb,5,41.68,11
+2026-12-18,Harborline Wholesale,Sparkling Water,each,24,9.95,8
+2026-12-18,Harborline Wholesale,Coffee Beans,lb,5,68.89,9
+2026-12-18,Midwest Harvest Foods,Coffee Beans,lb,5,71.34,7
+2026-12-18,Harborline Wholesale,Compostable Bowl,each,300,54.25,10
+2026-12-18,Harborline Wholesale,Bowl Lid,each,300,23.91,7
+2026-12-18,Harborline Wholesale,Sandwich Wrap,each,1000,60.43,10
+2026-12-18,Harborline Wholesale,Fry Boat,each,500,45.01,13
+2026-12-18,Harborline Wholesale,Cold Cup,each,600,65.44,11
+2026-12-18,Harborline Wholesale,Cup Lid,each,600,23.76,12
+2026-12-18,Harborline Wholesale,Side Cup,each,500,24.69,16
+2026-12-23,Midwest Harvest Foods,Chicken Breast,lb,40,133.41,4
+2026-12-23,Harborline Wholesale,Chicken Breast,lb,40,129.63,5
+2026-12-23,Midwest Harvest Foods,Chicken Thigh,lb,40,83.47,6
+2026-12-23,Harborline Wholesale,Chicken Thigh,lb,40,84.22,6
+2026-12-23,Midwest Harvest Foods,Turkey Breast,lb,20,88.20,13
+2026-12-23,Midwest Harvest Foods,Chickpeas,lb,25,27.24,5
+2026-12-23,Harborline Wholesale,Chickpeas,lb,25,26.83,4
+2026-12-23,Midwest Harvest Foods,Jasmine Rice,lb,50,34.66,6
+2026-12-23,Harborline Wholesale,Jasmine Rice,lb,50,34.73,4
+2026-12-23,Midwest Harvest Foods,Quinoa,lb,25,58.15,13
+2026-12-23,Harborline Wholesale,Brioche Bun,each,48,21.86,7
+2026-12-23,Midwest Harvest Foods,Brioche Bun,each,48,22.01,7
+2026-12-23,Harborline Wholesale,Flour Tortilla,each,120,25.04,7
+2026-12-23,Coastal Provisions Co.,Russet Potato,lb,50,23.19,5
+2026-12-23,Harborline Wholesale,Russet Potato,lb,50,21.40,5
+2026-12-23,Coastal Provisions Co.,Sweet Potato,lb,40,33.28,15
+2026-12-23,Coastal Provisions Co.,Romaine,lb,24,41.60,6
+2026-12-23,Harborline Wholesale,Romaine,lb,24,39.32,6
+2026-12-23,Coastal Provisions Co.,Kale,lb,12,24.66,11
+2026-12-23,Coastal Provisions Co.,Tomato,lb,25,37.97,8
+2026-12-23,Harborline Wholesale,Tomato,lb,25,35.65,6
+2026-12-23,Coastal Provisions Co.,Cucumber,lb,20,23.76,17
+2026-12-23,Coastal Provisions Co.,Red Onion,lb,25,18.78,7
+2026-12-23,Harborline Wholesale,Red Onion,lb,25,18.02,8
+2026-12-23,Coastal Provisions Co.,Avocado,each,48,71.18,7
+2026-12-23,Harborline Wholesale,Avocado,each,48,65.92,5
+2026-12-23,Coastal Provisions Co.,Cilantro,lb,6,26.56,14
+2026-12-23,Coastal Provisions Co.,Jalapeño,lb,10,17.51,16
+2026-12-23,Coastal Provisions Co.,Lemon,each,95,32.08,5
+2026-12-23,Harborline Wholesale,Lemon,each,95,30.29,9
+2026-12-23,Midwest Harvest Foods,Cheddar,lb,20,70.70,5
+2026-12-23,Harborline Wholesale,Cheddar,lb,20,71.69,5
+2026-12-23,Harborline Wholesale,Mayonnaise,gal,4,70.96,10
+2026-12-23,Midwest Harvest Foods,Mayonnaise,gal,4,69.86,7
+2026-12-23,Harborline Wholesale,Hot Sauce,gal,4,85.55,12
+2026-12-23,Harborline Wholesale,Teriyaki Sauce,gal,4,65.01,15
+2026-12-23,Harborline Wholesale,Ranch Dressing,gal,4,55.02,12
+2026-12-23,Harborline Wholesale,Hot Honey,gal,1,27.45,11
+2026-12-23,Harborline Wholesale,Olive Oil,gal,6,149.02,6
+2026-12-23,Midwest Harvest Foods,Olive Oil,gal,6,158.23,7
+2026-12-23,Harborline Wholesale,Fryer Oil,gal,35,550.22,9
+2026-12-23,Midwest Harvest Foods,Seasoning Blend,lb,10,60.99,7
+2026-12-23,Midwest Harvest Foods,Chicken Breading,lb,25,45.60,4
+2026-12-23,Harborline Wholesale,Chicken Breading,lb,25,45.48,6
+2026-12-23,Midwest Harvest Foods,Macaroni,lb,20,22.70,12
+2026-12-23,Harborline Wholesale,Cheese Sauce,gal,4,49.49,8
+2026-12-23,Coastal Provisions Co.,Coleslaw Mix,lb,20,26.48,8
+2026-12-23,Harborline Wholesale,Coleslaw Mix,lb,20,24.85,8
+2026-12-23,Harborline Wholesale,Lemonade Concentrate,gal,4,70.99,8
+2026-12-23,Harborline Wholesale,Black Tea,lb,5,42.33,15
+2026-12-23,Harborline Wholesale,Sparkling Water,each,24,9.72,15
+2026-12-23,Harborline Wholesale,Coffee Beans,lb,5,68.89,5
+2026-12-23,Midwest Harvest Foods,Coffee Beans,lb,5,70.91,5
+2026-12-23,Harborline Wholesale,Compostable Bowl,each,300,54.70,14
+2026-12-23,Harborline Wholesale,Bowl Lid,each,300,24.25,8
+2026-12-23,Harborline Wholesale,Sandwich Wrap,each,1000,60.23,10
+2026-12-23,Harborline Wholesale,Fry Boat,each,500,45.41,14
+2026-12-23,Harborline Wholesale,Cold Cup,each,600,66.79,13
+2026-12-23,Harborline Wholesale,Cup Lid,each,600,24.02,13
+2026-12-23,Harborline Wholesale,Side Cup,each,500,24.89,7

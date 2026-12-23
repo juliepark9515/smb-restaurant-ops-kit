@@ -1,0 +1,125 @@
+menu_item,category,menu_price,ingredient,qty_per_serving,unit
+Harbor Chicken Bowl,Bowls,14.50,Chicken Breast,0.375,lb
+Harbor Chicken Bowl,Bowls,14.50,Jasmine Rice,0.3,lb
+Harbor Chicken Bowl,Bowls,14.50,Romaine,0.12,lb
+Harbor Chicken Bowl,Bowls,14.50,Tomato,0.08,lb
+Harbor Chicken Bowl,Bowls,14.50,Cucumber,0.06,lb
+Harbor Chicken Bowl,Bowls,14.50,Avocado,0.25,each
+Harbor Chicken Bowl,Bowls,14.50,Cilantro,0.01,lb
+Harbor Chicken Bowl,Bowls,14.50,Olive Oil,0.004,gal
+Harbor Chicken Bowl,Bowls,14.50,Seasoning Blend,0.01,lb
+Harbor Chicken Bowl,Bowls,14.50,Compostable Bowl,1,each
+Harbor Chicken Bowl,Bowls,14.50,Bowl Lid,1,each
+Spice Fire Bowl,Bowls,15.00,Chicken Thigh,0.375,lb
+Spice Fire Bowl,Bowls,15.00,Jasmine Rice,0.3,lb
+Spice Fire Bowl,Bowls,15.00,Kale,0.1,lb
+Spice Fire Bowl,Bowls,15.00,Jalapeño,0.03,lb
+Spice Fire Bowl,Bowls,15.00,Red Onion,0.05,lb
+Spice Fire Bowl,Bowls,15.00,Hot Sauce,0.003,gal
+Spice Fire Bowl,Bowls,15.00,Hot Honey,0.002,gal
+Spice Fire Bowl,Bowls,15.00,Olive Oil,0.003,gal
+Spice Fire Bowl,Bowls,15.00,Compostable Bowl,1,each
+Spice Fire Bowl,Bowls,15.00,Bowl Lid,1,each
+Garden Grain Bowl,Bowls,13.50,Chickpeas,0.25,lb
+Garden Grain Bowl,Bowls,13.50,Quinoa,0.22,lb
+Garden Grain Bowl,Bowls,13.50,Kale,0.12,lb
+Garden Grain Bowl,Bowls,13.50,Tomato,0.08,lb
+Garden Grain Bowl,Bowls,13.50,Cucumber,0.08,lb
+Garden Grain Bowl,Bowls,13.50,Avocado,0.5,each
+Garden Grain Bowl,Bowls,13.50,Lemon,0.25,each
+Garden Grain Bowl,Bowls,13.50,Olive Oil,0.005,gal
+Garden Grain Bowl,Bowls,13.50,Compostable Bowl,1,each
+Garden Grain Bowl,Bowls,13.50,Bowl Lid,1,each
+Teriyaki Crunch Bowl,Bowls,14.75,Chicken Thigh,0.35,lb
+Teriyaki Crunch Bowl,Bowls,14.75,Jasmine Rice,0.32,lb
+Teriyaki Crunch Bowl,Bowls,14.75,Coleslaw Mix,0.15,lb
+Teriyaki Crunch Bowl,Bowls,14.75,Teriyaki Sauce,0.006,gal
+Teriyaki Crunch Bowl,Bowls,14.75,Seasoning Blend,0.008,lb
+Teriyaki Crunch Bowl,Bowls,14.75,Compostable Bowl,1,each
+Teriyaki Crunch Bowl,Bowls,14.75,Bowl Lid,1,each
+Crispy Chicken Sandwich,Sandwiches,12.50,Chicken Breast,0.4,lb
+Crispy Chicken Sandwich,Sandwiches,12.50,Brioche Bun,1,each
+Crispy Chicken Sandwich,Sandwiches,12.50,Romaine,0.05,lb
+Crispy Chicken Sandwich,Sandwiches,12.50,Tomato,0.06,lb
+Crispy Chicken Sandwich,Sandwiches,12.50,Mayonnaise,0.004,gal
+Crispy Chicken Sandwich,Sandwiches,12.50,Chicken Breading,0.06,lb
+Crispy Chicken Sandwich,Sandwiches,12.50,Fryer Oil,0.008,gal
+Crispy Chicken Sandwich,Sandwiches,12.50,Sandwich Wrap,1,each
+Nashville Heat Sandwich,Sandwiches,13.25,Chicken Breast,0.4,lb
+Nashville Heat Sandwich,Sandwiches,13.25,Brioche Bun,1,each
+Nashville Heat Sandwich,Sandwiches,13.25,Hot Sauce,0.005,gal
+Nashville Heat Sandwich,Sandwiches,13.25,Coleslaw Mix,0.08,lb
+Nashville Heat Sandwich,Sandwiches,13.25,Chicken Breading,0.06,lb
+Nashville Heat Sandwich,Sandwiches,13.25,Fryer Oil,0.008,gal
+Nashville Heat Sandwich,Sandwiches,13.25,Sandwich Wrap,1,each
+Herb Turkey Club,Sandwiches,12.75,Turkey Breast,0.3,lb
+Herb Turkey Club,Sandwiches,12.75,Brioche Bun,1,each
+Herb Turkey Club,Sandwiches,12.75,Romaine,0.06,lb
+Herb Turkey Club,Sandwiches,12.75,Tomato,0.06,lb
+Herb Turkey Club,Sandwiches,12.75,Cheddar,0.06,lb
+Herb Turkey Club,Sandwiches,12.75,Mayonnaise,0.003,gal
+Herb Turkey Club,Sandwiches,12.75,Sandwich Wrap,1,each
+Spicy Veggie Melt,Sandwiches,8.75,Chickpeas,0.22,lb
+Spicy Veggie Melt,Sandwiches,8.75,Avocado,1,each
+Spicy Veggie Melt,Sandwiches,8.75,Cheddar,0.12,lb
+Spicy Veggie Melt,Sandwiches,8.75,Brioche Bun,1,each
+Spicy Veggie Melt,Sandwiches,8.75,Tomato,0.08,lb
+Spicy Veggie Melt,Sandwiches,8.75,Red Onion,0.04,lb
+Spicy Veggie Melt,Sandwiches,8.75,Jalapeño,0.02,lb
+Spicy Veggie Melt,Sandwiches,8.75,Mayonnaise,0.004,gal
+Spicy Veggie Melt,Sandwiches,8.75,Sandwich Wrap,1,each
+Classic Chicken Tenders,Chicken,9.50,Chicken Breast,0.55,lb
+Classic Chicken Tenders,Chicken,9.50,Chicken Breading,0.08,lb
+Classic Chicken Tenders,Chicken,9.50,Fryer Oil,0.012,gal
+Classic Chicken Tenders,Chicken,9.50,Ranch Dressing,0.004,gal
+Classic Chicken Tenders,Chicken,9.50,Fry Boat,1,each
+Hot Honey Tenders,Chicken,12.25,Chicken Breast,0.55,lb
+Hot Honey Tenders,Chicken,12.25,Chicken Breading,0.08,lb
+Hot Honey Tenders,Chicken,12.25,Fryer Oil,0.012,gal
+Hot Honey Tenders,Chicken,12.25,Hot Honey,0.004,gal
+Hot Honey Tenders,Chicken,12.25,Ranch Dressing,0.003,gal
+Hot Honey Tenders,Chicken,12.25,Fry Boat,1,each
+Grilled Chicken Plate,Chicken,13.75,Chicken Breast,0.45,lb
+Grilled Chicken Plate,Chicken,13.75,Jasmine Rice,0.28,lb
+Grilled Chicken Plate,Chicken,13.75,Romaine,0.1,lb
+Grilled Chicken Plate,Chicken,13.75,Tomato,0.07,lb
+Grilled Chicken Plate,Chicken,13.75,Olive Oil,0.004,gal
+Grilled Chicken Plate,Chicken,13.75,Seasoning Blend,0.01,lb
+Grilled Chicken Plate,Chicken,13.75,Compostable Bowl,1,each
+Grilled Chicken Plate,Chicken,13.75,Bowl Lid,1,each
+Seasoned Fries,Sides,3.75,Russet Potato,0.55,lb
+Seasoned Fries,Sides,3.75,Fryer Oil,0.015,gal
+Seasoned Fries,Sides,3.75,Seasoning Blend,0.015,lb
+Seasoned Fries,Sides,3.75,Fry Boat,1,each
+Sweet Potato Wedges,Sides,5.00,Sweet Potato,0.5,lb
+Sweet Potato Wedges,Sides,5.00,Fryer Oil,0.012,gal
+Sweet Potato Wedges,Sides,5.00,Seasoning Blend,0.012,lb
+Sweet Potato Wedges,Sides,5.00,Fry Boat,1,each
+House Slaw,Sides,3.75,Coleslaw Mix,0.28,lb
+House Slaw,Sides,3.75,Mayonnaise,0.003,gal
+House Slaw,Sides,3.75,Lemon,0.1,each
+House Slaw,Sides,3.75,Side Cup,1,each
+Mac & Cheese,Sides,5.25,Macaroni,0.25,lb
+Mac & Cheese,Sides,5.25,Cheese Sauce,0.012,gal
+Mac & Cheese,Sides,5.25,Cheddar,0.04,lb
+Mac & Cheese,Sides,5.25,Side Cup,1,each
+Side Salad,Sides,4.25,Romaine,0.2,lb
+Side Salad,Sides,4.25,Tomato,0.06,lb
+Side Salad,Sides,4.25,Cucumber,0.06,lb
+Side Salad,Sides,4.25,Ranch Dressing,0.003,gal
+Side Salad,Sides,4.25,Side Cup,1,each
+Fresh Lemonade,Beverages,3.50,Lemonade Concentrate,0.008,gal
+Fresh Lemonade,Beverages,3.50,Lemon,0.2,each
+Fresh Lemonade,Beverages,3.50,Cold Cup,1,each
+Fresh Lemonade,Beverages,3.50,Cup Lid,1,each
+Iced Tea,Beverages,2.95,Black Tea,0.012,lb
+Iced Tea,Beverages,2.95,Lemon,0.1,each
+Iced Tea,Beverages,2.95,Cold Cup,1,each
+Iced Tea,Beverages,2.95,Cup Lid,1,each
+Sparkling Citrus,Beverages,3.75,Sparkling Water,1,each
+Sparkling Citrus,Beverages,3.75,Lemon,0.15,each
+Sparkling Citrus,Beverages,3.75,Cold Cup,1,each
+Sparkling Citrus,Beverages,3.75,Cup Lid,1,each
+Cold Brew,Beverages,4.25,Coffee Beans,0.045,lb
+Cold Brew,Beverages,4.25,Cold Cup,1,each
+Cold Brew,Beverages,4.25,Cup Lid,1,each
