@@ -2,6 +2,9 @@
 
 Client-side food cost, vendor price-spike, and menu engineering toolkit for U.S. independent restaurants and small multi-unit franchise operators.
 
+- Source: [https://github.com/juliepark9515/smb-restaurant-ops-kit](https://github.com/juliepark9515/smb-restaurant-ops-kit)
+- Live demo: [https://juliepark9515.github.io/smb-restaurant-ops-kit/](https://juliepark9515.github.io/smb-restaurant-ops-kit/)
+
 Independent operators already have the numbers they need — POS exports, supplier invoices, and recipes — but those files usually live in three different portals. Enterprise inventory suites are expensive, and uploading plate costs to a hosted SaaS is a hard sell when the data is the P&L. **SMB Restaurant Ops Kit** turns those CSVs into an executive dashboard in the browser. Nothing is uploaded to a server.
 
 The repo ships with a 90-day synthetic dataset for a fictional fast-casual restaurant, **Harbor & Spice Kitchen**, plus three fictional suppliers:
@@ -27,6 +30,10 @@ No real employer, franchise brand, or proprietary data is included.
 - Follow the in-app Operator Guide for POS export steps, formulas, and a 30-day cost workflow.
 
 All parsing and math run locally in the browser.
+
+## Live demo
+
+The GitHub Pages build is published at [https://juliepark9515.github.io/smb-restaurant-ops-kit/](https://juliepark9515.github.io/smb-restaurant-ops-kit/). Sample data loads on first visit; uploaded CSVs still stay in the browser.
 
 ## Quick start
 

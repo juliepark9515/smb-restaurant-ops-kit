@@ -126,7 +126,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand">
-            <img src="/favicon.svg" alt="" />
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" />
             <div>
               <strong>SMB Restaurant Ops Kit</strong>
               <span>
